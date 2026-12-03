@@ -142,7 +142,7 @@ domain, and are inside the program.
 
 Download a zip from [Releases](../../releases/latest), or take the `.exe` straight from [`public/`](public), which
 always holds the latest build: `outbound-watch.exe`, about 3 MB, for Windows 10 and 11 on x64
-PCs. It runs on the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) installed on the PC,
+PCs. It runs on the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) or a later one installed on the PC,
 which Microsoft Update keeps patched. Without it, Windows offers to download it.
 
 Closing the window leaves it watching in the tray; **Quit** is in the tray icon's menu. Starting it again shows the

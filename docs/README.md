@@ -11,7 +11,7 @@ Every page of `outbound-watch`, with what each part of it does and how to use it
 ## The short version
 
 ```
-1. Download outbound-watch.exe from the latest release, and run it (it needs the .NET 10 Desktop Runtime).
+1. Download outbound-watch.exe from the latest release, and run it (it needs the .NET 10 Desktop Runtime or a later one).
 2. Click Restart as administrator (bottom left), so that bytes and UDP are watched too.
 3. Click Download on Live, for each address's network and country.
 4. On Expected, turn on a list, or right-click a connection on Live and choose Expect this….

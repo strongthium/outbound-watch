@@ -11,7 +11,7 @@ to install: put it in a folder of your own and run it.
 
 ## What it needs
 
-The [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0), which Microsoft Update keeps patched.
+The [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) or a later one, which Microsoft Update keeps patched.
 Without it, Windows offers to download it the first time the program is run.
 
 ## Where to get it
